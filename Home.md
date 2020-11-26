@@ -33,6 +33,7 @@ Data visualization is used across all industries to increase sales with existing
 * Tableau Desktop by Tableau
 * Sisense by Sisense
 * Microstrategy by Microstrategy
+* Google Data Studio by Google
 
 **References:**
 1. Benefits of good visualization - https://dzone.com/articles/6-ways-data-visualization-can-change-your-company
