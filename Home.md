@@ -27,7 +27,14 @@ Here are some ways that data visualization affects decision-making and changes o
 
 Data visualization is used across all industries to increase sales with existing customers and target new markets and demographics for potential customers. The World Advertising and Research Center (WARC) predicts that in 2020 half of the world’s advertising dollars will be spent online, which means companies everywhere have discovered the importance of web data. As a crucial step in data analytics, data visualization gives companies critical insights into untapped information and messages that would otherwise be lost. The days of scouring through thousands of rows of spreadsheets are over, as now we have a visual summary of data to identify trends and patterns.
 
+**Some of the popular & leading BI/Visualization tools in the market (As of 2020 November)**
+* Power BI by Microsoft
+* Qlik Sense by Qlik
+* Tableau Desktop by Tableau
+* Sisense by Sisense
+* Microstrategy by Microstrategy
 
 **References:**
 1. Benefits of good visualization - https://dzone.com/articles/6-ways-data-visualization-can-change-your-company
 2. Importance of visualization & who uses visualizations ? - https://analytiks.co/importance-of-data-visualization/
+3. Best tools for data visualization - https://www.techradar.com/in/best/best-bi-tools
